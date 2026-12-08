@@ -2,8 +2,6 @@
 
 **A comedy outlining and writing-prompt studio for writers.**
 
-Created by **[Vincent Kovar](https://github.com/VincentKovar)**
-
 > [!NOTE]
 > **An outliner, not a ghostwriter:** Folio & Farce is strictly an **outlining and writing-prompt tool**. It **does not do the writing for you**, nor is it intended to. It hands you comedic friction—flawed characters, conflicting goals, beat structures, and blank Markdown drafting scaffolds—so *you* can write the scenes, jokes, and dialogue in your own voice.
 
